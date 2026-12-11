@@ -22,6 +22,8 @@ npx skills add horusdotdev/skills --skill horus-mcp
 
 ## Skills
 
+- [`product-concepts`](skills/product-concepts/SKILL.md): explore and iterate on product concepts visually with mockups, interactive prototypes, and paced walkthrough videos.
+
 ### personal
 
 - [`horus-mcp`](skills/personal/horus-mcp/SKILL.md): use the `horus` Code Mode MCP server first when looking for MCP tools.
