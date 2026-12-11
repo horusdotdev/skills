@@ -22,12 +22,12 @@ npx skills add horusdotdev/skills --skill horus-mcp
 
 ### Antigravity
 
-To load all global `~/.agents/skills` in Antigravity, add `~/.gemini/config/skills.json`:
+To load all global `~/.agents/skills` in Antigravity, add `~/.gemini/config/skills.json` using an **absolute path** (`~/` is not expanded):
 
 ```json
 {
   "entries": [
-    { "path": "~/.agents/skills" }
+    { "path": "/Users/<you>/.agents/skills" }
   ]
 }
 ```
