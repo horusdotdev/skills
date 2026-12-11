@@ -20,6 +20,18 @@ Install a single skill:
 npx skills add horusdotdev/skills --skill horus-mcp
 ```
 
+### Antigravity
+
+To load all global `~/.agents/skills` in Antigravity, add `~/.gemini/config/skills.json`:
+
+```json
+{
+  "entries": [
+    { "path": "~/.agents/skills" }
+  ]
+}
+```
+
 ## Skills
 
 - [`product-concepts`](skills/product-concepts/SKILL.md): explore and iterate on product concepts visually with mockups, interactive prototypes, and paced walkthrough videos.
