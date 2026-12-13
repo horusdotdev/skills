@@ -34,6 +34,7 @@ To load all global `~/.agents/skills` in Antigravity, add `~/.gemini/config/skil
 
 ## Skills
 
+- [`high-refresh-animations`](skills/high-refresh-animations/SKILL.md) helps build and measure smooth web animations and gestures using native scrolling, CSS timelines, and high-refresh rendering on iOS Safari.
 - [`product-concepts`](skills/product-concepts/SKILL.md): explore and iterate on product concepts visually with mockups, interactive prototypes, and paced walkthrough videos.
 - [`usability-review`](skills/usability-review/SKILL.md): audit an app against Nielsen's 10 Usability Heuristics with live captures, code inspection, a verified interactive HTML report, and optional PR follow-up.
 
